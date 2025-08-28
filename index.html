@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nandhini | Portfolio</title>
+  <style>
+    :root{
+      --bg:#f7f7f8; --text:#222; --muted:#555; --card:#fff; --accent:#222;
+      --radius:14px; --shadow:0 6px 18px rgba(0,0,0,.06);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial;
+         background:var(--bg); color:var(--text); line-height:1.6}
+    header{background:var(--accent); color:#fff; padding:42px 20px; text-align:center}
+    header h1{margin:0 0 6px; font-size:2.2rem}
+    header p{margin:0; opacity:.9}
+    nav{background:#3c3c3c; padding:10px; text-align:center; position:sticky; top:0; z-index:5}
+    nav a{color:#fff; text-decoration:none; font-weight:600; margin:0 14px}
+    section{max-width:1000px; margin:32px auto; padding:0 18px}
+    h2{text-align:center; margin:10px 0 18px}
+    .card{background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow); padding:22px; margin:16px 0}
+    footer{text-align:center; padding:22px; background:#222; color:#fff; margin-top:40px}
+
+    /* === SKILL BADGES === */
+    .skill-groups{display:grid; gap:24px}
+    .skill-group h3{margin:0 0 10px; font-size:1.05rem; color:var(--muted)}
+    .skill-grid{
+      display:grid; gap:14px;
+      grid-template-columns:repeat(auto-fit, minmax(170px, 1fr));
+    }
+    .skill-badge{
+      display:flex; align-items:center; gap:12px;
+      background:#fff; border-radius:12px; padding:12px 14px;
+      box-shadow:var(--shadow); transition:transform .12s ease;
+    }
+    .skill-badge:hover{transform:translateY(-2px)}
+    .skill-badge img{width:28px; height:28px}
+    .skill-badge span{font-weight:700}
+
+    /* social */
+    .social{display:flex; justify-content:center; gap:18px; margin-top:12px}
+    .social a{display:inline-flex; align-items:center; gap:8px; text-decoration:none; color:var(--text); font-weight:600}
+    .social img{width:24px; height:24px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>D. Nandhini</h1>
+    <p>Aspiring Software Developer • Computer Science & Engineering</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      Motivated and detail-oriented fresher with a strong foundation in programming, problem-solving, and software development.
+      Passionate about learning new technologies, collaborating with teams, and building innovative solutions.
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card skill-groups">
+      <!-- Programming Languages -->
+      <div class="skill-group">
+        <h3>Programming Languages</h3>
+        <div class="skill-grid">
+          <div class="skill-badge">
+            <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML logo">
+            <span>HTML</span>
+          </div>
+          <div class="skill-badge">
+            <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java logo">
+            <span>Core Java</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tools & Technologies -->
+      <div class="skill-group">
+        <h3>Tools & Technologies</h3>
+        <div class="skill-grid">
+          <div class="skill-badge">
+            <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/visualstudio/visualstudio-plain.svg" alt="VS Code logo">
+            <span>Visual Studio Code</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Productivity -->
+      <div class="skill-group">
+        <h3>Productivity</h3>
+        <div class="skill-grid">
+          <div class="skill-badge">
+            <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftoffice/microsoftoffice-plain.svg" alt="Microsoft Office logo">
+            <span>MS Office (Word, Excel, PPT)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Android Attendance System</h3>
+      <p>The Android Attendance System is a mobile application designed to automate and streamline the process of recording attendance for students, employees, or  event participants.The system replaces traditional manual attendance tracking methods with a digital, real-time, and secure solution. This system improves efficiency, reduces errors, and enhances transparency in attendance tracking.</p>
+    </div>
+    <div class="card">
+      <h3>Interoperative Biopsy Site Relocation (Endoscope)</h3>
+      <p>Interoperative Biopsy Site Relocation in Endoscope for Gastrointestinal Tract Using Hybrid Algorithms – Developed a method to accurately relocate biopsy sites during gastrointestinal endoscopic procedures, enhancing diagnostic precision and reducing repeated invasive tests by integrating multiple computational techniques. Implemented a hybrid algorithm approach combining multiple computational techniques for enhanced efficiency and accuracy.</p>
+    </div>
+   </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <p><strong>B.E. Computer Science & Engineering</strong> (2020–2024) — CGPA: 8.57</p>
+      <p><strong>HSC</strong> — 72% (2019–2020)</p>
+      <p><strong>SSLC</strong> — 78% (2017–2018)</p>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="card">
+      <p>Core Java — HTML, C, C++, Java at Neon Institute </p>
+      <p>Naan Mudhalvan Project — Airline Passenger Satisfaction (IBM)</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+      <p><strong>Email:</strong> nandhinid459@gmail.com</p>
+      <p><strong>Phone:</strong> +91 8056250795</p>
+      <p><strong>Location:</strong> Chennai, India</p>
+      <div class="social">
+        <a href="https://github.com/nandhinidamodaran" target="_blank" rel="noopener">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"> GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/nandhini-damodaran-48135024a" target="_blank" rel="noopener">
+          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn"> LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2025 Nandhini. All Rights Reserved.</footer>
+</body>
+</html>
